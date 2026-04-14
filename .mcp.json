@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "memory": {
+      "url": "${VINKIUS_MEMORY_MCP_URL}"
+    }
+  }
+}
